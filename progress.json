@@ -124,5 +124,14 @@
       "You are still ignoring why_am_i_hidden.txt. Find where the file is and fix that."
     ],
     "status": "Incomplete"
+  },
+  {
+    "exercise_name": "ignoring-somethings",
+    "started_at": 1795958927.104869,
+    "completed_at": 1795958939.576802,
+    "comments": [
+      "You are still ignoring many/file22.txt."
+    ],
+    "status": "Incomplete"
   }
 ]
